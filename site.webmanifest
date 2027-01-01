@@ -1,0 +1,13 @@
+{
+  "name": "Abdullah Tarar — abdullahtarar.dev",
+  "short_name": "Abdullah Tarar",
+  "description": "Founder and Developer of Famst Agency, Phalia, Pakistan. Business websites, e-commerce, AI tools, automation and custom software.",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#FAF9F5",
+  "theme_color": "#FAF9F5",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
